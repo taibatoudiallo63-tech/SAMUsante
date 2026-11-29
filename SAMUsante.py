@@ -269,7 +269,7 @@ def assigner_relais():
 
                     "ambulance": immat,
 
-                    "date": datetime.now(),
+                   "date": datetime.now().strftime("%d/%m/%Y %H:%M"),
 
                     "action": "Relais assigné"
 
@@ -409,7 +409,14 @@ ambulances.append({
     "statut": "Disponible",
     "hopital": "Hôpital de Mbour"
 })
-
+ambulances.append({
+    "immatriculation": "DK-321-GH",
+    "zone": "Saint-Louis",
+    "latitude": 16.03,
+    "longitude": -16.50,
+    "statut": "Disponible",
+    "hopital": "Hôpital de Saint-Louis"
+})
 
 ambulances.append({
     "immatriculation": "DK-012-EF",
@@ -512,4 +519,4 @@ while True:
 
     else:
 
-        print("Choix invalide. Veuillez réessayer."
+        print("Choix invalide. Veuillez réessayer.")
